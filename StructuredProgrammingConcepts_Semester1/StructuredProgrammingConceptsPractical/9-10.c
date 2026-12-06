@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-#define COLLEGE "ABC College"
+#define COLLEGE "Chitkara University"
 
 int main()
 {
