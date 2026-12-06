@@ -10,14 +10,14 @@ int main()
     char grade = 'A';
 
     // Declaring a constant
-    const int rollNo = 101;
+    const double rollNo = 2610990478;
 
     // Displaying variable values
     printf("College Name: %s\n", COLLEGE);
     printf("Age: %d\n", age);
     printf("Marks: %.2f\n", marks);
     printf("Grade: %c\n", grade);
-    printf("Roll Number: %d\n", rollNo);
+    printf("Roll Number: %.0lf\n", rollNo);
 
     // A variable declared inside this block has local scope
     {
