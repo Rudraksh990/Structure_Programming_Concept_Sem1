@@ -1,0 +1,20 @@
+Experiment No. 31-32
+
+Aim: Print the patterns shown in the practical using nested loops.
+
+Concept Used:
+
+1) An outer loop controls rows; an inner loop prints symbols; bounds control the shape; newline moves to the next row.
+
+Application: Pattern printing builds skill with nested loops.
+
+Compilation and Execution:
+Step 1: Save your program in VS Code as exp31_32.c.
+Step 2: Open the project folder and the integrated terminal.
+Step 3: Enter the program in your editor. (Program code is not included in this text file.)
+Step 4: Compile using: gcc exp31_32.c -o exp31_32
+Step 5: Run on Windows using: .\exp31_32.exe
+Step 6: Try suitable sample inputs and check the result.
+
+----------------------------------------
+Rudraksh [2610990478] (G12A)

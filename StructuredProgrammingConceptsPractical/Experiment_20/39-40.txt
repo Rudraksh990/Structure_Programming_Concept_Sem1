@@ -1,0 +1,20 @@
+Experiment No. 39-40
+
+Aim: Write functions to calculate factorial, check primality, and swap two numbers.
+
+Concept Used:
+
+1) Functions organize reusable instructions; parameters pass values; returns send results; pointers let a function modify caller variables.
+
+Application: Functions make programs modular and reusable.
+
+Compilation and Execution:
+Step 1: Save your program in VS Code as exp39_40.c.
+Step 2: Open the project folder and the integrated terminal.
+Step 3: Enter the program in your editor. (Program code is not included in this text file.)
+Step 4: Compile using: gcc exp39_40.c -o exp39_40
+Step 5: Run on Windows using: .\exp39_40.exe
+Step 6: Try suitable sample inputs and check the result.
+
+----------------------------------------
+Rudraksh [2610990478] (G12A)

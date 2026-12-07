@@ -1,0 +1,20 @@
+Experiment No. 23-24
+
+Aim: Check whether a number is an Armstrong number using a for loop.
+
+Concept Used:
+
+1) A for loop repeats controlled steps; remainder and integer division extract digits; an Armstrong number equals the sum of its digits raised to the digit count.
+
+Application: Digit-based checks practice loops and number properties.
+
+Compilation and Execution:
+Step 1: Save your program in VS Code as exp23_24.c.
+Step 2: Open the project folder and the integrated terminal.
+Step 3: Enter the program in your editor. (Program code is not included in this text file.)
+Step 4: Compile using: gcc exp23_24.c -o exp23_24
+Step 5: Run on Windows using: .\exp23_24.exe
+Step 6: Try suitable sample inputs and check the result.
+
+----------------------------------------
+Rudraksh [2610990478] (G12A)

@@ -1,0 +1,20 @@
+Experiment No. 27-28
+
+Aim: Generate the Fibonacci series.
+
+Concept Used:
+
+1) Each term after the first two sums the preceding terms; loops generate values; variables track sequence state; a count controls termination.
+
+Application: Sequence generation demonstrates iteration and state updates.
+
+Compilation and Execution:
+Step 1: Save your program in VS Code as exp27_28.c.
+Step 2: Open the project folder and the integrated terminal.
+Step 3: Enter the program in your editor. (Program code is not included in this text file.)
+Step 4: Compile using: gcc exp27_28.c -o exp27_28
+Step 5: Run on Windows using: .\exp27_28.exe
+Step 6: Try suitable sample inputs and check the result.
+
+----------------------------------------
+Rudraksh [2610990478] (G12A)
