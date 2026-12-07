@@ -1,0 +1,20 @@
+Experiment No. 05-06
+
+Aim: Use #define to create constants, include stdio.h, and demonstrate comments.
+
+Concept Used:
+
+1) Preprocessor directives start with #; #include makes header declarations available; #define creates a macro; comments do not affect execution.
+
+Application: Named constants make programs easier to read and update.
+
+Compilation and Execution:
+Step 1: Save your program in VS Code as exp05_06.c.
+Step 2: Open the project folder and the integrated terminal.
+Step 3: Enter the program in your editor. (Program code is not included in this text file.)
+Step 4: Compile using: gcc exp05_06.c -o exp05_06
+Step 5: Run on Windows using: .\exp05_06.exe
+Step 6: Try suitable sample inputs and check the result.
+
+----------------------------------------
+Rudraksh [2610990478] (G12A)

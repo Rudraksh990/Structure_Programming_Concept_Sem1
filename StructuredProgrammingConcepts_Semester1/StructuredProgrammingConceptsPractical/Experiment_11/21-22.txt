@@ -1,0 +1,20 @@
+Experiment No. 21-22
+
+Aim: Use a while loop to print the sum of the first n natural numbers.
+
+Concept Used:
+
+1) A while loop repeats while its condition is true; a counter tracks progress; an accumulator stores the total; updates ensure termination.
+
+Application: Loops automate repeated calculations.
+
+Compilation and Execution:
+Step 1: Save your program in VS Code as exp21_22.c.
+Step 2: Open the project folder and the integrated terminal.
+Step 3: Enter the program in your editor. (Program code is not included in this text file.)
+Step 4: Compile using: gcc exp21_22.c -o exp21_22
+Step 5: Run on Windows using: .\exp21_22.exe
+Step 6: Try suitable sample inputs and check the result.
+
+----------------------------------------
+Rudraksh [2610990478] (G12A)

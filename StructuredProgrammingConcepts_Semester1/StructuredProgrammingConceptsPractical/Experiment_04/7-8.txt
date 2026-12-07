@@ -1,0 +1,20 @@
+Experiment No. 07-08
+
+Aim: Read a student's name, age, and marks in three subjects, then display details in a formatted way.
+
+Concept Used:
+
+1) Variables store data; types represent text, integers, and decimals; input and output use format specifiers.
+
+Application: Formatted input and output are useful for records and data-entry programs.
+
+Compilation and Execution:
+Step 1: Save your program in VS Code as exp07_08.c.
+Step 2: Open the project folder and the integrated terminal.
+Step 3: Enter the program in your editor. (Program code is not included in this text file.)
+Step 4: Compile using: gcc exp07_08.c -o exp07_08
+Step 5: Run on Windows using: .\exp07_08.exe
+Step 6: Try suitable sample inputs and check the result.
+
+----------------------------------------
+Rudraksh [2610990478] (G12A)
