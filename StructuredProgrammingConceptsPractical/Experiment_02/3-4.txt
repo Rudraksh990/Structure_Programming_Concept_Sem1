@@ -1,0 +1,20 @@
+Experiment No. 03-04
+
+Aim: Print Hello, C! and explore comments, main, and basic syntax.
+
+Concept Used:
+
+1) main is the entry point; printf displays output; statements end in semicolons; comments are ignored by the compiler.
+
+Application: Basic output and syntax are the starting point for C programs.
+
+Compilation and Execution:
+Step 1: Save your program in VS Code as exp03_04.c.
+Step 2: Open the project folder and the integrated terminal.
+Step 3: Enter the program in your editor. (Program code is not included in this text file.)
+Step 4: Compile using: gcc exp03_04.c -o exp03_04
+Step 5: Run on Windows using: .\exp03_04.exe
+Step 6: Try suitable sample inputs and check the result.
+
+----------------------------------------
+Rudraksh [2610990478] (G12A)

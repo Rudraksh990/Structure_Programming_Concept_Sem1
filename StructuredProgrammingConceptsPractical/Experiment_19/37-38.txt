@@ -1,0 +1,20 @@
+Experiment No. 37-38
+
+Aim: Display prime numbers in an interval using a function.
+
+Concept Used:
+
+1) A prime is greater than one with no divisors except one and itself; a function can test primality; a loop checks the interval.
+
+Application: Reusable functions separate prime checking from input and output.
+
+Compilation and Execution:
+Step 1: Save your program in VS Code as exp37_38.c.
+Step 2: Open the project folder and the integrated terminal.
+Step 3: Enter the program in your editor. (Program code is not included in this text file.)
+Step 4: Compile using: gcc exp37_38.c -o exp37_38
+Step 5: Run on Windows using: .\exp37_38.exe
+Step 6: Try suitable sample inputs and check the result.
+
+----------------------------------------
+Rudraksh [2610990478] (G12A)
