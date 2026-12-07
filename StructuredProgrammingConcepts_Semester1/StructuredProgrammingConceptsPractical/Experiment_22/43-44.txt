@@ -1,0 +1,20 @@
+Experiment No. 43-44
+
+Aim: Store student marks in an array, calculate total, average, highest, and lowest, and add matrices using 2D arrays.
+
+Concept Used:
+
+1) Arrays store multiple values; loops calculate statistics; 2D arrays represent rows and columns; matrix addition adds matching cells.
+
+Application: Arrays organize scores and matrix data for repeated processing.
+
+Compilation and Execution:
+Step 1: Save your program in VS Code as exp43_44.c.
+Step 2: Open the project folder and the integrated terminal.
+Step 3: Enter the program in your editor. (Program code is not included in this text file.)
+Step 4: Compile using: gcc exp43_44.c -o exp43_44
+Step 5: Run on Windows using: .\exp43_44.exe
+Step 6: Try suitable sample inputs and check the result.
+
+----------------------------------------
+Rudraksh [2610990478] (G12A)

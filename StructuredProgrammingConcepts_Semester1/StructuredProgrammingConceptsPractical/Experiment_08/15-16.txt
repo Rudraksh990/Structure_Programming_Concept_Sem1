@@ -1,0 +1,20 @@
+Experiment No. 15-16
+
+Aim: Use the ternary operator to find the maximum of three numbers and demonstrate casts between int, float, and char.
+
+Concept Used:
+
+1) The conditional operator selects between expressions; type conversion changes a value's type; explicit casts state intent; integer and floating calculations differ.
+
+Application: Conditional expressions and casts support decisions and controlled conversions.
+
+Compilation and Execution:
+Step 1: Save your program in VS Code as exp15_16.c.
+Step 2: Open the project folder and the integrated terminal.
+Step 3: Enter the program in your editor. (Program code is not included in this text file.)
+Step 4: Compile using: gcc exp15_16.c -o exp15_16
+Step 5: Run on Windows using: .\exp15_16.exe
+Step 6: Try suitable sample inputs and check the result.
+
+----------------------------------------
+Rudraksh [2610990478] (G12A)

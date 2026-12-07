@@ -1,0 +1,23 @@
+Experiment No. 53-54
+
+Aim: Create a C program to add two distances in inches and feet using the concept of structures.
+
+Concept Used:
+
+1) A structure groups related values, such as feet and inches, into one record.
+2) Structure variables can represent the two distances.
+3) Add the feet and inches fields separately, then convert every 12 inches into 1 foot.
+4) The remainder after conversion gives the inches portion of the result.
+
+Application: Structure-based distance calculations are useful when organizing and adding measurements with multiple units.
+
+Compilation and Execution:
+Step 1: Save your program in VS Code as exp53_54.c.
+Step 2: Open the project folder and the integrated terminal.
+Step 3: Enter the program in your editor. (Program code is not included in this text file.)
+Step 4: Compile using: gcc exp53_54.c -o exp53_54
+Step 5: Run on Windows using: .\exp53_54.exe
+Step 6: Enter two distances and check that the inches are normalized to less than 12.
+
+----------------------------------------
+Rudraksh [2610990478] (G12A)
